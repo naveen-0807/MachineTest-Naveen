@@ -75,8 +75,8 @@ src/
 
 Use the designated Firebase test phone numbers to bypass actual SMS delivery during development.
 Example Test Credentials:
-- **Phone Number**: +91 98765 43210
-- **OTP**: 123456
+- **Phone Number**: +91 7896302541
+- **OTP**: 080704
 
 ## Code Quality
 
